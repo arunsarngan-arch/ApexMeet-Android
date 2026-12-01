@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">ApexMeet</string>
+    <string name="default_server_url">https://apexmeet.online</string>
+    <!-- Public GitHub repository for automatic OTA updates: USERNAME/REPO_NAME -->
+    <string name="github_repo">arunsarngan-arch/ApexMeet-Android</string>
+    <string name="error_camera_mic_denied">Camera and Microphone permissions are required for ApexMeet video meetings.</string>
+</resources>

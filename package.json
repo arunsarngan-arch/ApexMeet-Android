@@ -1,0 +1,14 @@
+{
+  "name": "apexmeet-android",
+  "version": "1.0.0",
+  "description": "ApexMeet Native & Capacitor Android Application",
+  "private": true,
+  "scripts": {
+    "open": "cap open android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.0.1",
+    "@capacitor/cli": "^7.0.1",
+    "@capacitor/core": "^7.0.1"
+  }
+}

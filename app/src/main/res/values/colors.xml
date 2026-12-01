@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary_navy">#0A2540</color>
+    <color name="primary_navy_dark">#06182B</color>
+    <color name="accent_blue">#1D4ED8</color>
+    <color name="accent_gold">#D4AF37</color>
+    <color name="bg_canvas">#E5EEF8</color>
+    <color name="surface_white">#FFFFFF</color>
+    <color name="text_main">#0A2540</color>
+    <color name="text_muted">#64748B</color>
+</resources>

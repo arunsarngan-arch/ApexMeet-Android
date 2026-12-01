@@ -1,0 +1,15 @@
+{
+  "appId": "online.apexmeet.app",
+  "appName": "ApexMeet",
+  "webDir": "app/src/main/assets/public",
+  "server": {
+    "url": "https://apexmeet.online",
+    "cleartext": false,
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": false,
+    "backgroundColor": "#0A2540",
+    "webContentsDebuggingEnabled": false
+  }
+}
